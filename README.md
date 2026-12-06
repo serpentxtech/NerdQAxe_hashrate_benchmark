@@ -117,13 +117,13 @@ you want to say thanks, it is very much appreciated. Please never feel obliged.
 **Bitcoin** (on-chain)
 
 ```
-bc1qeepmx84606m0fphpuvlcafz9ukfmgyrlxjkt72
+bc1qzs9qhzshzje235lp2ycuspddnlg6vf0puua3j0
 ```
 
 **USDC** - **Solana network only**
 
 ```
-JAY1A2kXYY8jLzedyXFxJMoPZ5hS6Ja9K2qDPtx64Lbs
+5NVSPPoPb3LXPsGceBBMutkkurWLh5sxEbnq1yCZU1fq
 ```
 
 > Send USDC on the **Solana** network only. USDC sent to this address over
