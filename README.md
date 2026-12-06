@@ -104,7 +104,7 @@ This tool descends from the Bitaxe hashrate-benchmark lineage:
 
 - [mrv777/Bitaxe-Hashrate-Benchmark](https://github.com/mrv777/Bitaxe-Hashrate-Benchmark)
   — the original Bitaxe hashrate benchmark (GPL-3.0) this ultimately derives from.
-- [SerpentXSF/Bitaxe-Hashrate-Benchmark](https://github.com/SerpentXSF/Bitaxe-Hashrate-Benchmark)
+- [decentralized-mining/Bitaxe-Hashrate-Benchmark](https://gitlab.com/decentralized-mining/Bitaxe-Hashrate-Benchmark)
   — the error-aware fork of mrv777's tool; this repo adapts its error/thermal-gated
   selection logic for the NerdQAxe++ (4× BM1370, NerdOS API differences).
 
